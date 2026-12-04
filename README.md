@@ -39,15 +39,15 @@ and writes a ranked shortlist of at most 10 eligible games
 
 | case | score | | case | score |
 |---|---|---|---|---|
-| ex1 | 1.000 | | p07 | 0.650 |
-| p01 | 0.469 | | p08 | 0.703 |
-| p02 | 0.390 | | p09 | 0.647 |
-| p03 | 0.531 | | p10 | 1.000 |
-| p04 | 0.509 | | p11 | 1.000 |
-| p05 | 0.586 | | p12 | 1.000 |
-| p06 | 0.354 | | | |
+| ex1 | 1.0000 | | p07 | 0.5806 |
+| p01 | 0.4693 | | p08 | 0.7850 |
+| p02 | 0.4693 | | p09 | 0.6033 |
+| p03 | 0.5307 | | p10 | 1.0000 |
+| p04 | 0.5531 | | p11 | 1.0000 |
+| p05 | 0.5856 | | p12 | 1.0000 |
+| p06 | 0.4996 | | | |
 
-11 of 13 pass (p02 and p06 are near misses just under the 0.4 bar).
+13 of 13 pass the 0.4 bar.
 Runtime is ~50–260 ms per case (cap 2 s). Output is deterministic:
 same input bytes give same output bytes. Pure Python standard library,
 no network, no files read besides the input snapshot.
